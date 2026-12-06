@@ -1,0 +1,104 @@
+name: Play Store build
+
+# Run by hand: Actions tab -> "Play Store build" -> Run workflow.
+# Makes a signed .aab for Google Play and attaches it to the run (Summary -> Artifacts).
+# Needs two repository secrets: PLAY_UPLOAD_KEY (the upload key file, base64) and PLAY_UPLOAD_PASSWORD.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: play-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check the signing secrets are set
+        env:
+          KEY: ${{ secrets.PLAY_UPLOAD_KEY }}
+          PASS: ${{ secrets.PLAY_UPLOAD_PASSWORD }}
+        run: |
+          [ -n "$KEY" ] || { echo "::error::The secret PLAY_UPLOAD_KEY is missing. Add it under Settings > Secrets and variables > Actions."; exit 1; }
+          [ -n "$PASS" ] || { echo "::error::The secret PLAY_UPLOAD_PASSWORD is missing. Add it under Settings > Secrets and variables > Actions."; exit 1; }
+
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Create the Android project from the web page
+        working-directory: app
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          npm ci
+          npm run www
+          # "store": "play" turns off the app's own update bar; Google Play handles updates.
+          echo "{\"version\": \"1.1.${{ github.run_number }}\", \"store\": \"play\"}" > www/app-version.json
+          npx cap add android
+          npx @capacitor/assets generate --android --iconBackgroundColor '#E89F7D' --iconBackgroundColorDark '#E89F7D' --splashBackgroundColor '#FFFFFF' --splashBackgroundColorDark '#121212'
+          npx cap sync android
+
+      - name: Set the version number
+        working-directory: app/android/app
+        run: |
+          # Play needs a higher versionCode for every upload. 1000+ keeps it above the GitHub APK builds.
+          sed -i "s/versionCode 1$/versionCode $((1000 + ${{ github.run_number }}))/" build.gradle
+          sed -i "s/versionName \"1.0\"/versionName \"1.1.${{ github.run_number }}\"/" build.gradle
+          grep -n "versionCode\|versionName\|targetSdk" build.gradle ../variables.gradle || true
+
+      - name: Add the upload key
+        working-directory: app/android/app
+        env:
+          KEY: ${{ secrets.PLAY_UPLOAD_KEY }}
+        run: |
+          echo "$KEY" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/upload-key.p12"
+          cat >> build.gradle <<'GRADLE'
+
+          android {
+              signingConfigs {
+                  upload {
+                      storeFile file(System.getenv("UPLOAD_KEY_FILE"))
+                      storePassword System.getenv("UPLOAD_KEY_PASSWORD")
+                      keyAlias "upload"
+                      keyPassword System.getenv("UPLOAD_KEY_PASSWORD")
+                      storeType "pkcs12"
+                  }
+              }
+              buildTypes {
+                  release {
+                      signingConfig signingConfigs.upload
+                  }
+              }
+          }
+          GRADLE
+
+      - name: Build the signed app bundle
+        working-directory: app/android
+        env:
+          UPLOAD_KEY_FILE: ${{ runner.temp }}/upload-key.p12
+          UPLOAD_KEY_PASSWORD: ${{ secrets.PLAY_UPLOAD_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon bundleRelease
+          cp app/build/outputs/bundle/release/app-release.aab "$GITHUB_WORKSPACE/dinosaur-kingdom-1.1.${{ github.run_number }}.aab"
+          rm -f "$UPLOAD_KEY_FILE"
+          keytool -printcert -jarfile "$GITHUB_WORKSPACE/dinosaur-kingdom-1.1.${{ github.run_number }}.aab" | head -8
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dinosaur-kingdom-play-1.1.${{ github.run_number }}
+          path: dinosaur-kingdom-1.1.${{ github.run_number }}.aab
+          retention-days: 30
+          if-no-files-found: error

@@ -19,6 +19,12 @@ Live site: https://sayantandatta.github.io/mesozoic-carousel/
 - **Family tree** on every card opens a pop-up: the groups it belongs to run from Dinosauria at the top down to the dinosaur in the centre, with its closest relatives on the site underneath.
 - **Every slide has its own address**, like `#Velociraptor`, so you can share or bookmark a dinosaur. In the family tree, each relative, the centre dinosaur and the members of every group (tap "N on this site") link to their slides, and the browser's back button returns to the previous one.
 
+## Google Play
+
+- `privacy.html` is the privacy policy (linked from the site and the Play listing).
+- `store/` holds the Play listing graphics: `icon-512.png` and `feature-graphic.png` (1024×500).
+- **Play Store build** (Actions tab, run by hand) makes a signed `.aab` from two repository secrets, `PLAY_UPLOAD_KEY` (the upload key file, base64) and `PLAY_UPLOAD_PASSWORD`. Download it from the run's Summary page under Artifacts. The Play copy turns off the app's own update bar, since Play handles updates.
+
 ## Submitting images
 
 Dinosaurs without a freely licensed picture show **No image available**. Anyone can offer one with **Submit an image** (in the top bar, on each no-image card and under About these pictures):

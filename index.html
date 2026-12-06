@@ -494,6 +494,7 @@ dialog.tree::backdrop{background:rgb(0 0 0 / .6)}
     <div class="more-about">
     <p class="note" id="note">Pictures are life restorations by paleoartists, from Wikimedia Commons; tap the credit under a picture to see the artist and licence. Nobody has photographed a living dinosaur, so these are scientists’ and artists’ best reconstructions. If there’s no freely licensed picture yet, the page says “No image available”. Ages and sizes come from Wikipedia; for most dinosaurs, “what it ate” is what its family is known to have eaten. Some weights, species names and fossil-photo links come from <a href="https://github.com/sopynya/DinoDatabase" target="_blank" rel="noopener">DinoDatabase</a> by sopynya.</p>
     <p class="note"><b>Have a picture?</b> If you made a life restoration of a dinosaur, or know of one under an open licence (CC0, public domain, CC BY or CC BY-SA), <a href="https://github.com/sayantandatta/mesozoic-carousel/issues/new?template=image-submission.yml" data-submit target="_blank" rel="noopener">submit an image</a>. It needs to be on Wikimedia Commons, which checks open licences; every submission is reviewed before it appears.</p>
+    <p class="note"><a href="privacy.html">Privacy policy</a>: the app and site collect no personal information.</p>
     </div>
   </section>
 </main>
@@ -1674,7 +1675,9 @@ function markSlide(d){   // keep the address in step with the card, without addi
 (async function appUpdateCheck(){
   if(!NATIVE) return;
   try{
-    const mine=(await (await fetch("app-version.json",{cache:"no-store"})).json()).version;           // written by the build, e.g. "1.0.7"
+    const built=await (await fetch("app-version.json",{cache:"no-store"})).json();   // written by the build, e.g. {"version":"1.0.7"}
+    if(built.store==="play") return;   // the Google Play copy is updated by Play itself
+    const mine=built.version;
     const rel=await (await fetch("https://api.github.com/repos/sayantandatta/mesozoic-carousel/releases/latest",{cache:"no-store"})).json();
     const latest=((rel.tag_name||"").match(/(\d+(?:\.\d+)+)/)||[])[1];
     const num=v=>v.split(".").map(Number), newer=(a,b)=>{ const x=num(a), y=num(b); for(let i=0;i<Math.max(x.length,y.length);i++){ const d=(x[i]||0)-(y[i]||0); if(d) return d>0 } return false };
