@@ -10412,9 +10412,12 @@
 {
 "name":"Hypselospinus",
 "wiki":"Hypselospinus",
-"period":null,
-"ma":null,
-"len":null,
+"period":"Early Cretaceous",
+"ma":[
+140,
+137
+],
+"len":"6 m",
 "group":"ornithopod",
 "diet":"herb",
 "tpl":"igu",
@@ -10431,7 +10434,7 @@
 "Europe"
 ],
 "hips":"bird",
-"size":null,
+"size":"medium",
 "cimg":"https://upload.wikimedia.org/wikipedia/commons/0/05/Hypselospinus_NT_flipped_transparent.png",
 "cfile":"Hypselospinus NT flipped transparent.png",
 "cart":"Nobu Tamura",
