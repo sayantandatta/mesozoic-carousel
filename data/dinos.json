@@ -1222,7 +1222,7 @@
 "wiki":"Allosaurus",
 "period":"Late Jurassic",
 "ma":[
-155,
+156,
 143
 ],
 "len":"8 m",
@@ -1797,7 +1797,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Andesaurus LM.png",
 "Andesaurus Giganotosaurus.jpg"
 ],
 "places":[
@@ -2129,7 +2128,7 @@
 "wiki":"Anzu wyliei",
 "period":"Late Cretaceous",
 "ma":[
-67,
+72,
 66
 ],
 "len":null,
@@ -2331,12 +2330,12 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Aragosaurus LM.png",
 "Aragosaurus tarde (cropped).png",
 "Aragosaurus tarde.png",
 "Aragosaurus and Torvosaurus.jpg",
 "Aragosaurus, Lourinhasaurus y Galvesaurus.png",
-"Aragosaurus ischiaticus y Torvosaurus en Dinópolis (cropped).jpg"
+"Aragosaurus ischiaticus y Torvosaurus en Dinópolis (cropped).jpg",
+"Aragosaurus ischiaticus y Torvosaurus en Dinópolis.jpg"
 ],
 "places":[
 "Europe"
@@ -2543,9 +2542,7 @@
 "tpl":"igu",
 "eats":"leaves and other plants, and perhaps the odd small animal",
 "notDino":false,
-"alts":[
-"Arcusaurus LM.png"
-],
+"alts":[],
 "places":[
 "Africa"
 ],
@@ -2961,9 +2958,7 @@
 "tpl":"trex",
 "eats":"meat, mostly other dinosaurs",
 "notDino":false,
-"alts":[
-"Aublysodon.jpg"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -3058,7 +3053,6 @@
 "eats":"leaves from tall trees and other plants, swallowed without chewing",
 "notDino":false,
 "alts":[
-"Australodocus LM.png",
 "Australodocus.jpeg"
 ],
 "places":[
@@ -3114,10 +3108,10 @@
 66
 ],
 "len":"6 m",
-"group":"dromaeosaur",
+"group":"theropod",
 "diet":"carn",
-"tpl":"velo",
-"eats":"small and medium-sized animals, gripped with its sickle-shaped foot claws",
+"tpl":"allo",
+"eats":"meat, hunting other animals",
 "notDino":false,
 "img":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Austroraptor_Restoration.png/960px-Austroraptor_Restoration.png",
 "file":"Austroraptor Restoration.png",
@@ -3369,9 +3363,7 @@
 "tpl":"trex",
 "eats":"meat, mostly other dinosaurs",
 "notDino":false,
-"alts":[
-"Bagaraatan.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -3393,7 +3385,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Bagualia alba.jpg",
 "MEF Bagualia.jpg"
 ],
 "places":[
@@ -3572,9 +3563,7 @@
 "tpl":"para",
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
-"alts":[
-"Barilium.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -3881,9 +3870,7 @@
 "tpl":"allo",
 "eats":"meat, hunting other animals",
 "notDino":false,
-"alts":[
-"Berberosaurus life restoration 2019.jpg"
-],
+"alts":[],
 "places":[
 "Africa"
 ],
@@ -4012,7 +3999,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Bonitasaura head.jpg",
 "Bonitasaura.jpg"
 ],
 "places":[
@@ -4035,9 +4021,7 @@
 "tpl":"velo",
 "eats":"small animals, insects and possibly plants",
 "notDino":false,
-"alts":[
-"Borogovia.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -4058,9 +4042,7 @@
 "tpl":"diplo",
 "eats":"leaves from tall trees and other plants, swallowed without chewing",
 "notDino":false,
-"alts":[
-"Bothriospondylus.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -5094,9 +5076,7 @@
 "tpl":"tri",
 "eats":"tough, low-growing plants, sliced with its sharp beak",
 "notDino":false,
-"alts":[
-"Chaoyangsaurus.png"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -5186,12 +5166,12 @@
 {
 "name":"Chialingosaurus",
 "wiki":"Chialingosaurus",
-"period":"Late Jurassic",
+"period":"Middle Jurassic",
 "ma":[
-160,
-160
+165,
+162
 ],
-"len":null,
+"len":"4 m",
 "group":"stegosaur",
 "diet":"herb",
 "tpl":"steg",
@@ -5209,7 +5189,7 @@
 "Asia"
 ],
 "hips":"bird",
-"size":null,
+"size":"medium",
 "cimg":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chialingosaurus_kuani.png/960px-Chialingosaurus_kuani.png",
 "cfile":"Chialingosaurus kuani.png",
 "cart":"Connor Ashbridge",
@@ -5527,7 +5507,6 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"Claosaurus yale.JPG",
 "Claosaurus.png"
 ],
 "places":[
@@ -5919,9 +5898,7 @@
 "tpl":"anky",
 "eats":"low ferns and other leafy plants",
 "notDino":false,
-"alts":[
-"Crichtonsaurus bohlini.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -5943,7 +5920,6 @@
 "eats":"meat, hunting other animals",
 "notDino":false,
 "alts":[
-"Cruxicheiros.jpg",
 "Cruxicheiros newmanorum.jpg",
 "Cruxicheiros newmanorum Herbert Gallery.jpg"
 ],
@@ -6180,11 +6156,27 @@
 "ckind":"plain"
 },
 {
+"name":"Darwinsaurus",
+"wiki":null,
+"period":null,
+"ma":null,
+"len":null,
+"group":null,
+"diet":null,
+"tpl":null,
+"eats":null,
+"notDino":false,
+"alts":[],
+"places":[],
+"hips":null,
+"size":null
+},
+{
 "name":"Daspletosaurus",
 "wiki":"Daspletosaurus",
 "period":"Late Cretaceous",
 "ma":[
-79,
+77,
 74
 ],
 "len":"9 m",
@@ -6238,9 +6230,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Datousaurus.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -6305,7 +6295,6 @@
 "eats":"meat, mostly other dinosaurs",
 "notDino":false,
 "alts":[
-"Acrophyseter deinodon restoration.jpg",
 "Deinodon horridus lectotype.png",
 "Deinodon.JPG",
 "Deinodon horridus phalanx.png"
@@ -6798,6 +6787,38 @@
 "size":null
 },
 {
+"name":"Dracorex",
+"wiki":"Dracorex",
+"period":"Late Cretaceous",
+"ma":[
+100,
+66
+],
+"len":null,
+"group":"pachycephalosaur",
+"diet":"herb",
+"tpl":"pachy",
+"eats":"leaves, seeds and fruit",
+"notDino":false,
+"img":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Life_restoration_of_Dracorex_hogwartsia.jpg/960px-Life_restoration_of_Dracorex_hogwartsia.jpg",
+"file":"Life restoration of Dracorex hogwartsia.jpg",
+"art":"Anonymous Dinonerd",
+"lic":"CC BY 4.0",
+"alts":[
+"Life restoration of Dracorex hogwartsia.jpg",
+"Dracorex hogwartsia life restoration.jpg",
+"Dracorex hogwartsia.png",
+"Dracorex.jpg",
+"Dracorex 1.jpg",
+"Dracorex 2.jpg"
+],
+"places":[
+"North America"
+],
+"hips":"bird",
+"size":null
+},
+{
 "name":"Dracovenator",
 "wiki":"Dracovenator",
 "period":"Early Jurassic",
@@ -6854,7 +6875,6 @@
 "eats":"fish and other sea animals",
 "notDino":true,
 "alts":[
-"Dravidosaurus restoration.png",
 "Dravidosaurus plates.png"
 ],
 "places":[
@@ -7244,7 +7264,6 @@
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
 "alts":[
-"Dysalotosaurus lettowvorbecki reconstruction.png",
 "Dysalotosaurus paleontological reconstruction by Sebastian Brandt (Reco-Brandt).jpg"
 ],
 "places":[
@@ -7267,9 +7286,7 @@
 "tpl":"diplo",
 "eats":"leaves from tall trees and other plants, swallowed without chewing",
 "notDino":false,
-"alts":[
-"Dyslocosaurus polyonychius.jpg"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -8129,9 +8146,7 @@
 "tpl":"allo",
 "eats":"meat, hunting other animals",
 "notDino":false,
-"alts":[
-"Erectopus.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -8173,9 +8188,7 @@
 "tpl":"galli",
 "eats":"leaves, pulled down from trees with its long claws",
 "notDino":false,
-"alts":[
-"Erliansaurus.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -8421,7 +8434,6 @@
 "eats":"leaves and other plants, and perhaps the odd small animal",
 "notDino":false,
 "alts":[
-"Ammosaurus Euskelosaurus Huene.png",
 "Euskelosaurus Coelophysis Huene.png",
 "Euskelosaurus africanus ischia.jpg"
 ],
@@ -8482,9 +8494,7 @@
 "tpl":"igu",
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
-"alts":[
-"Fabrosaurus australis mandible.jpg"
-],
+"alts":[],
 "places":[
 "Africa"
 ],
@@ -8605,7 +8615,6 @@
 "eats":"meat, hunting other animals",
 "notDino":false,
 "alts":[
-"Fukuiraptor.jpg",
 "Fukuiraptor Animatronics.jpg",
 "Fukuiraptor FPDMJH.jpg",
 "Fukuiraptor Odaiba 2.jpg"
@@ -8651,9 +8660,7 @@
 "tpl":"igu",
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
-"alts":[
-"Fulgurotherium australe.jpg"
-],
+"alts":[],
 "places":[
 "Australia"
 ],
@@ -8749,7 +8756,6 @@
 "eats":"low ferns and other leafy plants",
 "notDino":false,
 "alts":[
-"Gargoyleosaurus drinking.png",
 "Gargoyle.png",
 "Gargoyleosaurus.png"
 ],
@@ -8851,7 +8857,6 @@
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
 "alts":[
-"Gasparinisaura.jpg",
 "Gasparinisaura Cincosaltensis A74351020250105.jpg",
 "Gasparinisaura gastroliths.jpg"
 ],
@@ -9092,7 +9097,6 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"Gilmoreosaurus forelimb elements.jpg",
 "Gilmoreosaurus predentary.png",
 "Hadrosauroids maxillar foramina (Gilmoreosaurus).jpg",
 "Prof. Chas. Gilmore of Smithsonian Institution with dinosaur Diplodocus, 9-25-24 LCCN2016849560 (cropped).jpg"
@@ -9160,7 +9164,6 @@
 "eats":"leaves and other plants, and perhaps the odd small animal",
 "notDino":false,
 "alts":[
-"Glacialisaurus FMNH.jpg",
 "Glacialisaurus.jpg",
 "Glacialisaurus2.jpg",
 "Glacialisaurus astragalus.jpg",
@@ -9666,7 +9669,6 @@
 "eats":"plants and seeds, and possibly eggs and small animals",
 "notDino":false,
 "alts":[
-"Hagryphus giganteus trunk detail salt lake city.jpg",
 "Hagryphus.jpg",
 "Hagryphus giganteus chest detail salt lake city.jpg"
 ],
@@ -9814,12 +9816,12 @@
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
 "alts":[
-"Haya griva NT.jpg",
 "Haya Alghanim at the Red Sea International Film Festival 2025.jpg",
 "Haya Alghanim at the Red Sea International Film Festival 2025 2.jpg",
 "Mara haya hurriya.png",
 "Lwów. Apteka Szymona Haya.jpg",
-"Akegarasu Haya.jpg"
+"Akegarasu Haya.jpg",
+"Voiture d'Apparat du Sultan de Djockjokarta, fait par M.L. Hermans & Co a La Haya.jpg"
 ],
 "places":[
 "Asia"
@@ -9988,7 +9990,6 @@
 "eats":"plants, seeds, insects and small animals",
 "notDino":false,
 "alts":[
-"Hexing qingyi mist.jpg",
 "The Fourth Concubine of Hexing.jpg"
 ],
 "places":[
@@ -10045,8 +10046,7 @@
 "eats":"plants and seeds, and possibly eggs and small animals",
 "notDino":false,
 "alts":[
-"Heyuannia profile0.jpg",
-"Heyuannia.jpg"
+"Heyuannia profile0.jpg"
 ],
 "places":[
 "Asia"
@@ -10140,9 +10140,7 @@
 "tpl":"anky",
 "eats":"low ferns and other leafy plants",
 "notDino":false,
-"alts":[
-"Hoplitosaurus spined plate.jpg"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -10197,9 +10195,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Huanghetitan ruyangensis.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -10317,14 +10313,28 @@
 "tpl":"anky",
 "eats":"low ferns and other leafy plants",
 "notDino":false,
-"alts":[
-"Hungarosaurus.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
 "hips":"bird",
 "size":"medium"
+},
+{
+"name":"Huxleysaurus",
+"wiki":null,
+"period":null,
+"ma":null,
+"len":null,
+"group":null,
+"diet":null,
+"tpl":null,
+"eats":null,
+"notDino":false,
+"alts":[],
+"places":[],
+"hips":null,
+"size":null
 },
 {
 "name":"Hylaeosaurus",
@@ -10436,14 +10446,14 @@
 },
 {
 "name":"Hypselospinus",
-"wiki":"Hypselospinus",
+"wiki":null,
 "period":null,
 "ma":null,
 "len":null,
-"group":"ornithopod",
-"diet":"herb",
-"tpl":"igu",
-"eats":"low-growing plants such as ferns and horsetails",
+"group":null,
+"diet":null,
+"tpl":null,
+"eats":null,
 "notDino":false,
 "img":"https://upload.wikimedia.org/wikipedia/commons/2/2e/Hypselospinus_NT.jpg",
 "file":"Hypselospinus NT.jpg",
@@ -10455,7 +10465,7 @@
 "places":[
 "Europe"
 ],
-"hips":"bird",
+"hips":null,
 "size":null,
 "cimg":"https://upload.wikimedia.org/wikipedia/commons/0/05/Hypselospinus_NT_flipped_transparent.png",
 "cfile":"Hypselospinus NT flipped transparent.png",
@@ -10477,9 +10487,7 @@
 "tpl":"para",
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
-"alts":[
-"HypsibemaCrassicaudaVertNC.jpg"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -10635,8 +10643,8 @@
 "wiki":"Iguanodon",
 "period":"Late Jurassic",
 "ma":[
-126,
-122
+130,
+120
 ],
 "len":"11 m",
 "group":"hadrosaur",
@@ -10795,9 +10803,7 @@
 "tpl":"galli",
 "eats":"plants and seeds, and possibly eggs and small animals",
 "notDino":false,
-"alts":[
-"Ajancingenia yanshini profile1.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -10957,9 +10963,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Janenschia.jpg"
-],
+"alts":[],
 "places":[
 "Africa"
 ],
@@ -11181,7 +11185,6 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"Jinzhousaurus.png",
 "Jinzhousaurus.jpg",
 "Jinzhousaurus yangi.JPG",
 "Jinzhousaurus yangi Chaoyang.jpg"
@@ -11302,7 +11305,6 @@
 "eats":"small animals such as lizards, insects and early mammals",
 "notDino":false,
 "alts":[
-"Schiffweiler, GONDWANA - Das Praehistorium, Juravenator (?).jpg",
 "Juravenator.jpg",
 "Juravenator starkae.JPG",
 "Juravenator starkae head.jpg"
@@ -11333,7 +11335,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Kaatedocus siberi.jpg",
 "Juvenile Kaatedocus siberi (cropped).jpg",
 "Juvenile Kaatedocus siberi 2 (cropped).jpg",
 "Kaatedocus in Brussels.jpg"
@@ -11499,12 +11500,12 @@
 "eats":"plants and seeds, and possibly eggs and small animals",
 "notDino":false,
 "alts":[
-"Third Marine Expeditionary Force medical personnel share field medicine expertise with Khaan Quest participants 110802-M-IX060-136.jpg",
+"Tarbosaurus khaan.png",
 "Qubilai Setsen Khaan.JPG",
 "Les Polo devant Khubilai Khaan ms.B2.220r.jpg",
 "Technology adds realism for Khaan Quest combat lifesavers 110802-M-IX060-066.jpg",
 "Third Marine Expeditionary Force medical personnel share field medicine expertise with Khaan Quest participants 110802-M-IX060-152.jpg",
-"Third Marine Expeditionary Force medical personnel share field medicine expertise with Khaan Quest participants 110802-M-IX060-163.jpg"
+"Khaan.jpg"
 ],
 "places":[
 "Asia"
@@ -11768,7 +11769,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Kotasauraus.jpg",
 "Kotasauraus adilabad.jpg"
 ],
 "places":[
@@ -11968,7 +11968,6 @@
 "eats":"small animals",
 "notDino":true,
 "alts":[
-"Lagosuchus.jpg",
 "Lagosuchus Talampayensis.png"
 ],
 "places":[
@@ -12090,9 +12089,7 @@
 "tpl":"igu",
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
-"alts":[
-"Laosaurus celer pubis.png"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -12134,9 +12131,7 @@
 "tpl":"igu",
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
-"alts":[
-"Laquintasaura MBLUZ P.1396.png"
-],
+"alts":[],
 "places":[
 "South America"
 ],
@@ -12229,10 +12224,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Leinkupal.png",
-"Leinkupal laticauda.png"
-],
+"alts":[],
 "places":[
 "South America"
 ],
@@ -12602,9 +12594,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Limaysaurus.jpg"
-],
+"alts":[],
 "places":[
 "South America"
 ],
@@ -12762,7 +12752,7 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"Lophorhothon atopus.jpg"
+"Lophorhothon TD.png"
 ],
 "places":[
 "North America"
@@ -12973,7 +12963,6 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"Lurdusaurus.JPG",
 "Lurdusaurus1 flipped.jpg",
 "Lurdusaurus arenatus.jpg",
 "Lurdusaurus arenatus thumb spike.jpg"
@@ -13042,7 +13031,6 @@
 "eats":"plants, and maybe insects and small animals",
 "notDino":false,
 "alts":[
-"Lycorhinus.jpg",
 "Lycorhinus block in top view.jpg"
 ],
 "places":[
@@ -13389,9 +13377,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Malawisaurus-head.jpg"
-],
+"alts":[],
 "places":[
 "Africa"
 ],
@@ -13572,7 +13558,6 @@
 "eats":"leaves, pulled down from trees with its long claws",
 "notDino":false,
 "alts":[
-"Martharaptor.jpg",
 "Martharaptor greenriverensis.png"
 ],
 "places":[
@@ -14222,9 +14207,7 @@
 "tpl":"anky",
 "eats":"low ferns and other leafy plants",
 "notDino":false,
-"alts":[
-"Minotaurasaurus.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -14311,9 +14294,7 @@
 "tpl":"igu",
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
-"alts":[
-"Mochlodon suessi PIUW 2349-2.png"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -14472,7 +14453,6 @@
 "eats":"tough, low-growing plants, sliced with its sharp beak",
 "notDino":false,
 "alts":[
-"Montanoceratops.JPG",
 "Montanoceratops MOR 542.jpg"
 ],
 "places":[
@@ -14859,7 +14839,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Nebulasaurus.jpg",
 "Nebulasaurus taito.jpg"
 ],
 "places":[
@@ -15054,10 +15033,10 @@
 66
 ],
 "len":null,
-"group":"dromaeosaur",
+"group":"theropod",
 "diet":"carn",
-"tpl":"velo",
-"eats":"small and medium-sized animals, gripped with its sickle-shaped foot claws",
+"tpl":"allo",
+"eats":"meat, hunting other animals",
 "notDino":false,
 "img":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Neuquenraptor_argentinus_by_PaleoGeek.png/960px-Neuquenraptor_argentinus_by_PaleoGeek.png",
 "file":"Neuquenraptor argentinus by PaleoGeek.png",
@@ -15625,7 +15604,6 @@
 "eats":"low ferns and other leafy plants",
 "notDino":false,
 "alts":[
-"Oohkotokia.jpg",
 "Oohkotokia horneri.jpg",
 "Oohkotokia postcrania.jpg"
 ],
@@ -15711,7 +15689,6 @@
 "eats":"small and medium-sized animals, gripped with its sickle-shaped foot claws",
 "notDino":false,
 "alts":[
-"Ornithodesmus cluniculus.jpg",
 "Ornithodesmus latidens.jpg"
 ],
 "places":[
@@ -15819,7 +15796,6 @@
 "eats":"insects and other small animals",
 "notDino":false,
 "alts":[
-"Ornithopsis.jpg",
 "Ornithopsis leedsii.png",
 "Ornithopsis hulkei lectotype.jpeg"
 ],
@@ -15879,7 +15855,6 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"OrthomerusTeylers.JPG",
 "Orthomerus dolloi.jpg"
 ],
 "places":[
@@ -16280,9 +16255,7 @@
 "tpl":"anky",
 "eats":"low ferns and other leafy plants",
 "notDino":false,
-"alts":[
-"Palaeoscincus costatus.jpg"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -16650,9 +16623,7 @@
 "tpl":"allo",
 "eats":"meat, hunting other animals",
 "notDino":false,
-"alts":[
-"Paronychodon.png"
-],
+"alts":[],
 "places":[
 "North America",
 "Europe"
@@ -16847,7 +16818,6 @@
 "eats":"plants, and maybe insects and small animals",
 "notDino":false,
 "alts":[
-"Pegomastax africana reconstruction.jpg",
 "Pegomastax africana reconstruction transparent.png",
 "Pegomastax.jpg"
 ],
@@ -16919,7 +16889,6 @@
 "eats":"low ferns and other leafy plants",
 "notDino":false,
 "alts":[
-"Peloroplites head.webp",
 "Peloroplites price 1.jpg",
 "Peloroplites price 5.jpg"
 ],
@@ -17508,9 +17477,7 @@
 "tpl":"tri",
 "eats":"tough, low-growing plants, sliced with its sharp beak",
 "notDino":false,
-"alts":[
-"Prenoceratops dinosaur.png"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -17534,7 +17501,6 @@
 "notDino":false,
 "alts":[
 "Proa Newspaper.jpg",
-"C29f288. Proa de un barco en alta mar.jpg",
 "Anson proa.jpg"
 ],
 "places":[
@@ -17812,9 +17778,7 @@
 "tpl":"para",
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
-"alts":[
-"Protohadros by the beach.png"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -18324,7 +18288,6 @@
 "eats":"meat, hunting other animals",
 "notDino":false,
 "alts":[
-"RapatorCameronSpahn.jpg",
 "Rapator.png",
 "Rapator metacarpal.jpg"
 ],
@@ -18489,9 +18452,7 @@
 "tpl":"steg",
 "eats":"ferns, mosses and other low plants",
 "notDino":false,
-"alts":[
-"Regnosaurus.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -18973,9 +18934,7 @@
 "tpl":"anky",
 "eats":"low ferns and other leafy plants",
 "notDino":false,
-"alts":[
-"Sarcolestes.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -20308,8 +20267,8 @@
 "wiki":"Sinoceratops",
 "period":"Late Cretaceous",
 "ma":[
-77,
-74
+83,
+81
 ],
 "len":"5 m",
 "group":"ceratopsian",
@@ -20500,7 +20459,6 @@
 "eats":"meat, hunting other animals",
 "notDino":false,
 "alts":[
-"Sinosaurus.jpg",
 "Sinosaurus maxilla.jpg",
 "Sinosaurus triassicus 2.JPG"
 ],
@@ -20664,7 +20622,6 @@
 "eats":"meat, hunting other animals",
 "notDino":false,
 "alts":[
-"Skorpiovenator.png",
 "Skorpiovenator.JPG"
 ],
 "places":[
@@ -21085,7 +21042,6 @@
 "eats":"meat, mostly other dinosaurs",
 "notDino":false,
 "alts":[
-"Adult Stokesosaurus clevelandi predating on juvenile Allosaurus fragillis .png",
 "Stokesosaurus.jpg",
 "Stokesosaurus ilia 01.png"
 ],
@@ -21147,7 +21103,6 @@
 "eats":"low ferns and other leafy plants",
 "notDino":false,
 "alts":[
-"Struthiosaurus austriacus.jpg",
 "Struthiosaurus (8062141412).jpg",
 "Struthiosaurus occitanicus humerus.JPG"
 ],
@@ -21180,9 +21135,9 @@
 "eats":"leaves, seeds and fruit",
 "notDino":false,
 "alts":[
-"Life restoration of Stygimoloch spinifer.jpg",
 "Stygimoloch spinifer life restoration.jpg",
-"Stygimoloch NT small.jpg"
+"Stygimoloch NT small.jpg",
+"Stygimoloch spinifer.png"
 ],
 "places":[
 "North America"
@@ -21355,7 +21310,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Suuwassea.jpg",
 "Suuwassea cervicals 1-4.jpg",
 "Suuwassea emiliae3.JPG"
 ],
@@ -21413,9 +21367,7 @@
 "tpl":"allo",
 "eats":"meat, hunting other animals",
 "notDino":false,
-"alts":[
-"Szechuanosaurus (9964979326).jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -21581,7 +21533,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Tangvayosaurus.jpg",
 "TangvayosaurusSV3.jpg"
 ],
 "places":[
@@ -21605,7 +21556,6 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"Tanius.jpg",
 "Tanius transparent.png"
 ],
 "places":[
@@ -21837,7 +21787,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Riojavenatrix attacking Tastavinsaurus.jpg",
 "Tastavinsaurus y riojavenatrix en Dinópolis.jpg"
 ],
 "places":[
@@ -21908,9 +21857,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Tataouinea in situ.PNG"
-],
+"alts":[],
 "places":[
 "Africa"
 ],
@@ -21968,9 +21915,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Tazoudasaurus.jpg"
-],
+"alts":[],
 "places":[
 "Africa"
 ],
@@ -21991,9 +21936,7 @@
 "tpl":"coelo",
 "eats":"small animals",
 "notDino":true,
-"alts":[
-"Technosaurus premaxilla and dentary.jpg"
-],
+"alts":[],
 "places":[
 "North America"
 ],
@@ -22247,9 +22190,7 @@
 "tpl":"allo",
 "eats":"meat, hunting other animals",
 "notDino":false,
-"alts":[
-"Thecocoelurus.png"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -22619,7 +22560,6 @@
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
 "alts":[
-"Representación de un titanosaurio de Bagua (Titanosaurus).jpg",
 "Titanosaurus.jpg",
 "Titanosaurus blanfordi.jpg",
 "Titanosaurus madagascariensis.jpg"
@@ -22644,9 +22584,7 @@
 "tpl":"velo",
 "eats":"small animals, insects and possibly plants",
 "notDino":false,
-"alts":[
-"Tochisaurus.jpg"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -22661,20 +22599,24 @@
 162,
 145
 ],
-"len":null,
+"len":"25 m",
 "group":"sauropod",
 "diet":"herb",
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
+"img":"https://upload.wikimedia.org/wikipedia/commons/5/58/Tornieria_%28Barosaurus%29_africana_maxilla.png",
+"file":"Tornieria (Barosaurus) africana maxilla.png",
+"art":"Werner Janensch",
+"lic":"Public domain",
 "alts":[
-"Tornieria caudal.png"
+"Tornieria (Barosaurus) africana maxilla.png"
 ],
 "places":[
 "Africa"
 ],
 "hips":"lizard",
-"size":null
+"size":"giant"
 },
 {
 "name":"Torosaurus",
@@ -23543,9 +23485,7 @@
 "tpl":"galli",
 "eats":"plants, seeds, insects and small animals",
 "notDino":false,
-"alts":[
-"Valdoraptor.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -23567,7 +23507,6 @@
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
 "alts":[
-"Valdosaurus.png",
 "Valdosaurus detail 1.jpg",
 "Valdosaurus detail 7.jpg",
 "Valdosaurus sp.jpg"
@@ -23594,12 +23533,12 @@
 "eats":"small and medium-sized animals, gripped with its sickle-shaped foot claws",
 "notDino":false,
 "alts":[
-"Variraptor mechinorum reconstruction.png",
 "Variraptor Méchinorum.jpg",
 "Variraptor mechinorum.jpg",
 "Dinosauria - Variraptor mechinorum 05.jpg",
 "Variraptor mechinorum1.JPG",
-"Dinosauria - Variraptor mechinorum 01.jpg"
+"Dinosauria - Variraptor mechinorum 01.jpg",
+"Dinosauria - Variraptor mechinorum 06.jpg"
 ],
 "places":[
 "Europe"
@@ -23657,7 +23596,6 @@
 "eats":"meat, hunting other animals",
 "notDino":false,
 "alts":[
-"Velociped.jpeg",
 "Velocipes guerichi fibula.jpg"
 ],
 "places":[
@@ -23996,9 +23934,7 @@
 "tpl":"para",
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
-"alts":[
-"Willinakaqe.jpg"
-],
+"alts":[],
 "places":[
 "South America"
 ],
@@ -24398,7 +24334,6 @@
 "eats":"tough, low-growing plants, sliced with its sharp beak",
 "notDino":false,
 "alts":[
-"Xuanhuaceratops.jpg",
 "Xuanhuaceratops niei head.png"
 ],
 "places":[
@@ -24546,9 +24481,7 @@
 "tpl":"allo",
 "eats":"meat, hunting other animals",
 "notDino":false,
-"alts":[
-"Yaverlandia head (no color Reconstruction).png"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
@@ -24711,9 +24644,7 @@
 "tpl":"brach",
 "eats":"leaves from the tops of tall trees",
 "notDino":false,
-"alts":[
-"Yongjinglong.png"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
@@ -25001,7 +24932,6 @@
 "eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
 "alts":[
-"Head of Zephyrosaurus Sketch.jpg",
 "Zephyrosaurus in Berlin.jpg"
 ],
 "places":[
@@ -25029,9 +24959,7 @@
 "tpl":"para",
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
-"alts":[
-"Zhanghenglong maxilla.png"
-],
+"alts":[],
 "places":[
 "Asia"
 ],
