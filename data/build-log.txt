@@ -13,12 +13,14 @@ duplicate Sahaliyania -> Amurosaurus (kept Amurosaurus)
 duplicate Seismosaurus -> Diplodocus (kept Diplodocus)
 duplicate Sellosaurus -> Plateosaurus (kept Plateosaurus)
 duplicate Zhuchengosaurus -> Shantungosaurus (kept Shantungosaurus)
+picture banned after review: Dracorex Life restoration of Dracorex hogwartsia.jpg
+picture banned after review: Tornieria Tornieria (Barosaurus) africana maxilla.png
 family tree: 755 dinosaurs linked, 1084 groups
 lineage regrouped 73 dinosaurs
 enriched: 169 from DinoDatabase, 757 with places, 304 with size, 230 with weight
 clear-background pictures: 524
-new or changed pictures: 0 (listed in data/new_pictures.json)
-HEALTH requests: {'en.wikipedia.org': 131, 'commons.wikimedia.org': 658, 'www.wikidata.org': 30} failed: {} kept pictures checked: 597 gone: 0 clear pictures checked: 522 gone: 0
-757 dinosaurs, 601 with pictures, 755 with articles, 757 grouped, 745 with period
-0 new pictures to review
+new or changed pictures: 1 (listed in data/new_pictures.json)
+HEALTH requests: {'en.wikipedia.org': 131, 'commons.wikimedia.org': 666, 'www.wikidata.org': 30} failed: {} kept pictures checked: 597 gone: 2 clear pictures checked: 522 gone: 0
+757 dinosaurs, 600 with pictures, 755 with articles, 757 grouped, 745 with period
+1 new pictures to review
 review sheets written to review/new-*.png
