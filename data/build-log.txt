@@ -1,6 +1,7 @@
 duplicate Anatotitan -> Edmontosaurus annectens (kept Anatosaurus)
 duplicate Eobrontosaurus -> Brontosaurus (kept Brontosaurus)
 duplicate Gobiceratops -> Bagaceratops (kept Bagaceratops)
+duplicate Huxleysaurus -> Hypselospinus (kept Darwinsaurus)
 duplicate Kukufeldia -> Barilium (kept Barilium)
 duplicate Magnirostris -> Bagaceratops (kept Bagaceratops)
 duplicate Mantellodon -> Mantellisaurus (kept Mantellisaurus)
@@ -12,12 +13,12 @@ duplicate Sahaliyania -> Amurosaurus (kept Amurosaurus)
 duplicate Seismosaurus -> Diplodocus (kept Diplodocus)
 duplicate Sellosaurus -> Plateosaurus (kept Plateosaurus)
 duplicate Zhuchengosaurus -> Shantungosaurus (kept Shantungosaurus)
-family tree: 754 dinosaurs linked, 1083 groups
-lineage regrouped 74 dinosaurs
+family tree: 755 dinosaurs linked, 1084 groups
+lineage regrouped 73 dinosaurs
 enriched: 169 from DinoDatabase, 757 with places, 304 with size, 230 with weight
 clear-background pictures: 524
-new or changed pictures: 2 (listed in data/new_pictures.json)
-HEALTH requests: {'en.wikipedia.org': 131, 'commons.wikimedia.org': 675, 'www.wikidata.org': 30} failed: {} kept pictures checked: 595 gone: 0 clear pictures checked: 522 gone: 0
-759 dinosaurs, 601 with pictures, 754 with articles, 756 grouped, 745 with period
-2 new pictures to review
+new or changed pictures: 0 (listed in data/new_pictures.json)
+HEALTH requests: {'en.wikipedia.org': 131, 'commons.wikimedia.org': 658, 'www.wikidata.org': 30} failed: {} kept pictures checked: 597 gone: 0 clear pictures checked: 522 gone: 0
+757 dinosaurs, 601 with pictures, 755 with articles, 757 grouped, 745 with period
+0 new pictures to review
 review sheets written to review/new-*.png

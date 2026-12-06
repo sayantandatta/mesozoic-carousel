@@ -3108,10 +3108,10 @@
 66
 ],
 "len":"6 m",
-"group":"theropod",
+"group":"dromaeosaur",
 "diet":"carn",
-"tpl":"allo",
-"eats":"meat, hunting other animals",
+"tpl":"velo",
+"eats":"small and medium-sized animals, gripped with its sickle-shaped foot claws",
 "notDino":false,
 "img":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Austroraptor_Restoration.png/960px-Austroraptor_Restoration.png",
 "file":"Austroraptor Restoration.png",
@@ -6156,22 +6156,6 @@
 "ckind":"plain"
 },
 {
-"name":"Darwinsaurus",
-"wiki":null,
-"period":null,
-"ma":null,
-"len":null,
-"group":null,
-"diet":null,
-"tpl":null,
-"eats":null,
-"notDino":false,
-"alts":[],
-"places":[],
-"hips":null,
-"size":null
-},
-{
 "name":"Daspletosaurus",
 "wiki":"Daspletosaurus",
 "period":"Late Cretaceous",
@@ -9097,8 +9081,6 @@
 "eats":"leaves, twigs and conifer needles, ground up by hundreds of teeth",
 "notDino":false,
 "alts":[
-"Gilmoreosaurus predentary.png",
-"Hadrosauroids maxillar foramina (Gilmoreosaurus).jpg",
 "Prof. Chas. Gilmore of Smithsonian Institution with dinosaur Diplodocus, 9-25-24 LCCN2016849560 (cropped).jpg"
 ],
 "places":[
@@ -10321,22 +10303,6 @@
 "size":"medium"
 },
 {
-"name":"Huxleysaurus",
-"wiki":null,
-"period":null,
-"ma":null,
-"len":null,
-"group":null,
-"diet":null,
-"tpl":null,
-"eats":null,
-"notDino":false,
-"alts":[],
-"places":[],
-"hips":null,
-"size":null
-},
-{
 "name":"Hylaeosaurus",
 "wiki":"Hylaeosaurus",
 "period":"Early Cretaceous",
@@ -10446,14 +10412,14 @@
 },
 {
 "name":"Hypselospinus",
-"wiki":null,
+"wiki":"Hypselospinus",
 "period":null,
 "ma":null,
 "len":null,
-"group":null,
-"diet":null,
-"tpl":null,
-"eats":null,
+"group":"ornithopod",
+"diet":"herb",
+"tpl":"igu",
+"eats":"low-growing plants such as ferns and horsetails",
 "notDino":false,
 "img":"https://upload.wikimedia.org/wikipedia/commons/2/2e/Hypselospinus_NT.jpg",
 "file":"Hypselospinus NT.jpg",
@@ -10465,7 +10431,7 @@
 "places":[
 "Europe"
 ],
-"hips":null,
+"hips":"bird",
 "size":null,
 "cimg":"https://upload.wikimedia.org/wikipedia/commons/0/05/Hypselospinus_NT_flipped_transparent.png",
 "cfile":"Hypselospinus NT flipped transparent.png",
@@ -15033,10 +14999,10 @@
 66
 ],
 "len":null,
-"group":"theropod",
+"group":"dromaeosaur",
 "diet":"carn",
-"tpl":"allo",
-"eats":"meat, hunting other animals",
+"tpl":"velo",
+"eats":"small and medium-sized animals, gripped with its sickle-shaped foot claws",
 "notDino":false,
 "img":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Neuquenraptor_argentinus_by_PaleoGeek.png/960px-Neuquenraptor_argentinus_by_PaleoGeek.png",
 "file":"Neuquenraptor argentinus by PaleoGeek.png",
@@ -17501,7 +17467,9 @@
 "notDino":false,
 "alts":[
 "Proa Newspaper.jpg",
-"Anson proa.jpg"
+"Anson proa.jpg",
+"Proa valdearinnoensis.jpg",
+"Proa valdearinnoensis en Dinópolis.jpg"
 ],
 "places":[
 "Europe"
@@ -20459,7 +20427,6 @@
 "eats":"meat, hunting other animals",
 "notDino":false,
 "alts":[
-"Sinosaurus maxilla.jpg",
 "Sinosaurus triassicus 2.JPG"
 ],
 "places":[
@@ -21103,8 +21070,7 @@
 "eats":"low ferns and other leafy plants",
 "notDino":false,
 "alts":[
-"Struthiosaurus (8062141412).jpg",
-"Struthiosaurus occitanicus humerus.JPG"
+"Struthiosaurus (8062141412).jpg"
 ],
 "places":[
 "Europe"
@@ -23595,9 +23561,7 @@
 "tpl":"allo",
 "eats":"meat, hunting other animals",
 "notDino":false,
-"alts":[
-"Velocipes guerichi fibula.jpg"
-],
+"alts":[],
 "places":[
 "Europe"
 ],
