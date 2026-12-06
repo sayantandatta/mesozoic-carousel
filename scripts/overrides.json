@@ -11,6 +11,18 @@
  "Albertonykus": {
   "pick": "Albertonykus TD.png"
  },
+ "Amargastegos": {
+  "group": "stegosaur",
+  "diet": "herb",
+  "tpl": "steg",
+  "eats": "ferns, mosses and other low plants",
+  "period": "Early Cretaceous",
+  "ma": [
+   129,
+   122
+  ],
+  "hips": "bird"
+ },
  "Andesaurus": {
   "img": null,
   "file": null,
@@ -28,6 +40,11 @@
  },
  "Antarctosaurus": {
   "pick": "Antarctosaurus reconstruction.png"
+ },
+ "Aorun": {
+  "places": [
+   "Asia"
+  ]
  },
  "Aragosaurus": {
   "img": null,
@@ -63,6 +80,12 @@
   "lic": null
  },
  "Bagaraatan": {
+  "img": null,
+  "file": null,
+  "art": null,
+  "lic": null
+ },
+ "Bagualia": {
   "img": null,
   "file": null,
   "art": null,
@@ -106,6 +129,11 @@
   "file": null,
   "art": null,
   "lic": null
+ },
+ "Brontomerus": {
+  "places": [
+   "North America"
+  ]
  },
  "Chaoyangsaurus": {
   "img": null,
@@ -178,6 +206,11 @@
  "Eoraptor": {
   "pick": "Eoraptor resto. 01.png"
  },
+ "Epidexipteryx": {
+  "places": [
+   "Asia"
+  ]
+ },
  "Erectopus": {
   "img": null,
   "file": null,
@@ -247,6 +280,18 @@
   "art": null,
   "lic": null
  },
+ "Gnathovorax": {
+  "period": "Late Triassic",
+  "ma": [
+   233,
+   231
+  ]
+ },
+ "Gojirasaurus": {
+  "places": [
+   "North America"
+  ]
+ },
  "Guaibasaurus": {
   "pick": "Guaibasaurus-mingau.png"
  },
@@ -300,6 +345,23 @@
   "file": null,
   "art": null,
   "lic": null
+ },
+ "Hypacrosaurus": {
+  "group": "hadrosaur",
+  "diet": "herb",
+  "tpl": "para",
+  "eats": "leaves, twigs and conifer needles, ground up by hundreds of teeth"
+ },
+ "Hypselospinus": {
+  "places": [
+   "Europe"
+  ],
+  "period": "Early Cretaceous",
+  "ma": [
+   140,
+   137
+  ],
+  "len": "6 m"
  },
  "Hypsibema": {
   "img": null,
@@ -356,11 +418,21 @@
   "art": null,
   "lic": null
  },
+ "Kileskus": {
+  "places": [
+   "Asia"
+  ]
+ },
  "Kotasaurus": {
   "img": null,
   "file": null,
   "art": null,
   "lic": null
+ },
+ "Kulindadromeus": {
+  "places": [
+   "Asia"
+  ]
  },
  "Lagosuchus": {
   "img": null,
@@ -443,6 +515,17 @@
  "Metriacanthosaurus": {
   "pick": "Metriacanthosaurus.jpg"
  },
+ "Microceratops": {
+  "wiki": "Microceratus",
+  "group": "ceratopsian",
+  "diet": "herb",
+  "tpl": "tri",
+  "eats": "tough, low-growing plants, sliced with its sharp beak",
+  "period": "Late Cretaceous",
+  "places": [
+   "Asia"
+  ]
+ },
  "Minotaurasaurus": {
   "img": null,
   "file": null,
@@ -515,6 +598,13 @@
   "art": null,
   "lic": null
  },
+ "Patagotitan": {
+  "group": "sauropod",
+  "diet": "herb",
+  "tpl": "diplo",
+  "eats": "leaves from tall trees and other plants, swallowed without chewing",
+  "hips": "lizard"
+ },
  "Pedopenna": {
   "pick": "Pedopenna (scansoriopterygid).png"
  },
@@ -530,8 +620,20 @@
   "art": null,
   "lic": null
  },
+ "Pendraig": {
+  "period": "Late Triassic",
+  "ma": [
+   208,
+   201
+  ]
+ },
  "Pinacosaurus": {
   "pick": "MPC Pinacosaurus restoration.png"
+ },
+ "Poekilopleuron": {
+  "places": [
+   "Europe"
+  ]
  },
  "Prenoceratops": {
   "img": null,
@@ -564,6 +666,11 @@
  "Psittacosaurus": {
   "pick": "Psittacosaurus mongoliensis.png"
  },
+ "Quaesitosaurus": {
+  "places": [
+   "Asia"
+  ]
+ },
  "Rapator": {
   "img": null,
   "file": null,
@@ -591,11 +698,21 @@
  "Saturnalia": {
   "pick": "Saturnalia2.jpg"
  },
+ "Saurornithoides": {
+  "places": [
+   "Asia"
+  ]
+ },
  "Sciurumimus": {
   "pick": "Sciurumimus Recon.png"
  },
  "Scutellosaurus": {
   "pick": "Scutellosaurus TD.png"
+ },
+ "Similicaudipteryx": {
+  "places": [
+   "Asia"
+  ]
  },
  "Sinornithosaurus": {
   "pick": "Sinornithosaurus (flipped).jpg"
@@ -641,6 +758,21 @@
   "file": null,
   "art": null,
   "lic": null
+ },
+ "Sulaimanisaurus": {
+  "wiki": null,
+  "group": "sauropod",
+  "diet": "herb",
+  "tpl": "diplo",
+  "eats": "leaves from tall trees and other plants, swallowed without chewing",
+  "period": "Late Cretaceous",
+  "ma": [
+   72,
+   66
+  ],
+  "places": [
+   "Asia"
+  ]
  },
  "Suuwassea": {
   "img": null,
@@ -744,6 +876,12 @@
   "art": null,
   "lic": null
  },
+ "Velocipes": {
+  "img": null,
+  "file": null,
+  "art": null,
+  "lic": null
+ },
  "Wendiceratops": {
   "pick": "Wendiceratops pinhornensis.jpg"
  },
@@ -788,137 +926,5 @@
  },
  "Zuolong": {
   "pick": "Zuolong salleei.jpg"
- },
- "Hypacrosaurus": {
-  "group": "hadrosaur",
-  "diet": "herb",
-  "tpl": "para",
-  "eats": "leaves, twigs and conifer needles, ground up by hundreds of teeth"
- },
- "Microceratops": {
-  "wiki": "Microceratus",
-  "group": "ceratopsian",
-  "diet": "herb",
-  "tpl": "tri",
-  "eats": "tough, low-growing plants, sliced with its sharp beak",
-  "period": "Late Cretaceous",
-  "places": [
-   "Asia"
-  ]
- },
- "Sulaimanisaurus": {
-  "wiki": null,
-  "group": "sauropod",
-  "diet": "herb",
-  "tpl": "diplo",
-  "eats": "leaves from tall trees and other plants, swallowed without chewing",
-  "period": "Late Cretaceous",
-  "ma": [
-   72,
-   66
-  ],
-  "places": [
-   "Asia"
-  ]
- },
- "Aorun": {
-  "places": [
-   "Asia"
-  ]
- },
- "Brontomerus": {
-  "places": [
-   "North America"
-  ]
- },
- "Epidexipteryx": {
-  "places": [
-   "Asia"
-  ]
- },
- "Gojirasaurus": {
-  "places": [
-   "North America"
-  ]
- },
- "Hypselospinus": {
-  "places": [
-   "Europe"
-  ]
- },
- "Kileskus": {
-  "places": [
-   "Asia"
-  ]
- },
- "Kulindadromeus": {
-  "places": [
-   "Asia"
-  ]
- },
- "Poekilopleuron": {
-  "places": [
-   "Europe"
-  ]
- },
- "Quaesitosaurus": {
-  "places": [
-   "Asia"
-  ]
- },
- "Saurornithoides": {
-  "places": [
-   "Asia"
-  ]
- },
- "Similicaudipteryx": {
-  "places": [
-   "Asia"
-  ]
- },
- "Bagualia": {
-  "img": null,
-  "file": null,
-  "art": null,
-  "lic": null
- },
- "Velocipes": {
-  "img": null,
-  "file": null,
-  "art": null,
-  "lic": null
- },
- "Amargastegos": {
-  "group": "stegosaur",
-  "diet": "herb",
-  "tpl": "steg",
-  "eats": "ferns, mosses and other low plants",
-  "period": "Early Cretaceous",
-  "ma": [
-   129,
-   122
-  ],
-  "hips": "bird"
- },
- "Pendraig": {
-  "period": "Late Triassic",
-  "ma": [
-   208,
-   201
-  ]
- },
- "Gnathovorax": {
-  "period": "Late Triassic",
-  "ma": [
-   233,
-   231
-  ]
- },
- "Patagotitan": {
-  "group": "sauropod",
-  "diet": "herb",
-  "tpl": "diplo",
-  "eats": "leaves from tall trees and other plants, swallowed without chewing",
-  "hips": "lizard"
  }
 }
