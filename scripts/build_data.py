@@ -52,7 +52,7 @@ BANNED = {l.strip() for l in (ROOT / "scripts/banned_images.txt").read_text().sp
 # ---------- 1. find the right Wikipedia article ----------
 names = [n.strip() for n in (ROOT / "scripts/names.txt").read_text().splitlines() if n.strip()]
 SPECIAL = {"Yi": "Yi (dinosaur)"}
-DINO_WORDS = re.compile(r"dinosaur|sauropod|theropod|ornithopod|ceratops|saur|archosaur|synapsid|pterosaur|bird", re.I)
+DINO_WORDS = re.compile(r"dinosaur|sauropod|theropod|ornithopod|ornithisch|saurisch|iguanodon|ceratops|saur|archosaur|synapsid|pterosaur|bird", re.I)
 
 
 def resolve(titles):
@@ -277,7 +277,7 @@ def classify(text):
 
 
 # ---------- 5. pictures ----------
-BAD = re.compile(r"skull|skelet|size|bone|fossil|tooth|teeth|mount|holotype|specimen|scale|track|footprint|\bcast\b|museum|museo|jaw|claw|vertebr|diagram|statue|sculpture|park|exhibit|\btoy|stamp|\begg|nest|comparison|silhouette|outline|\bBW\b|black|NHM|AMNH|Senckenberg|display|Tyrrell|Jurassic World|dinopark|Dinosaurier|life-size|replica|robot|model|figure|portrait|bust|close-?up|\bhand|\bfoot|\bfeet|\barm\b|\bleg\b|\btail\b|map\b|phylogen|cladogram|chart|quarry|excavat|locality|formation|endocast|brain|pelvis|femur|manus|\bpes\b|sacrum|bite|lesion|patholog|growth|ontogen|\.svg|\.tif|\.gif|\.webm|\.ogv|\.ogg|\.pdf|\.djvu|1[89]\d\d|Knight|Owen|Marsh|Mantell", re.I)
+BAD = re.compile(r"skull|skelet|size|bone|fossil|tooth|teeth|mount|holotype|specimen|scale|track|footprint|\bcast\b|museum|museo|jaw|claw|vertebr|diagram|statue|sculpture|park|exhibit|\btoy|stamp|\begg|nest|comparison|silhouette|outline|\bBW\b|black|NHM|AMNH|Senckenberg|display|Tyrrell|Jurassic World|dinopark|Dinosaurier|life-size|replica|robot|model|figure|portrait|bust|close-?up|\bhand|\bfoot|\bfeet|\barm\b|\bleg\b|\btail\b|map\b|phylogen|cladogram|chart|quarry|excavat|locality|formation|endocast|brain|pelvis|femur|manus|maxill|mandib|dentary|cranium|cranial|humerus|tibia|fibula|scapula|ilium|ischium|pubis|\bribs?\b|osteoderm|\bpes\b|sacrum|bite|lesion|patholog|growth|ontogen|\.svg|\.tif|\.gif|\.webm|\.ogv|\.ogg|\.pdf|\.djvu|1[89]\d\d|Knight|Owen|Marsh|Mantell", re.I)
 GOOD = re.compile(r"restor|reconstr|\blife\b|flesh|paleoart|palaeoart|\bNT\b|durbed|steveoc|bonadonna|paleocolour|paleogeek|parker|martyniuk|jconway|wierum|abelov|belov|connolly|willoughby|tamura|PaleoNeolitic|TotalDino|\bTD\b|Conty|Sauroarchive|Ashbridge|mortimer|lida", re.I)
 FREE = re.compile(r"^(CC BY|CC BY-SA|CC0|Public domain|PD)", re.I)
 
@@ -511,7 +511,7 @@ LINEAGE_RULES = [  # (group, any of these clade names in the chain)
     ("synapsid", {"Synapsida"}),
     ("spinosaur", {"Spinosauridae", "Spinosaurinae", "Baryonychinae"}),
     ("tyrannosaur", {"Tyrannosauroidea", "Tyrannosauridae", "Pantyrannosauria"}),
-    ("dromaeosaur", {"Dromaeosauridae"}),
+    ("dromaeosaur", {"Dromaeosauridae", "Unenlagiidae", "Unenlagiinae"}),
     ("troodontid", {"Troodontidae"}),
     ("avialan", {"Avialae", "Archaeopterygidae", "Scansoriopterygidae", "Anchiornithidae", "Archaeopterygiformes"}),
     ("ornithomimosaur", {"Ornithomimosauria", "Ornithomimidae", "Deinocheiridae"}),
