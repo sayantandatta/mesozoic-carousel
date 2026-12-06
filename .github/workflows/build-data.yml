@@ -29,12 +29,16 @@ jobs:
           if [ -f scripts/REUSE_IMAGES ]; then export REUSE_IMAGES=1; fi
           set -o pipefail
           python scripts/build_data.py 2>&1 | tee build-log.txt
+      - name: Contact sheets of newly picked pictures
+        run: |
+          pip install pillow==11.0.0
+          python scripts/review_new.py 2>&1 | tee -a build-log.txt
       - name: Commit the data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p data && mv build-log.txt data/build-log.txt
-          git add data
+          git add data review
           git diff --cached --quiet && echo "No changes" || git commit -m "Update dinosaur data"
           git pull --rebase origin main
           git push

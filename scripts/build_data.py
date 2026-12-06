@@ -17,9 +17,14 @@ CM = "https://commons.wikimedia.org/w/api.php"
 WD = "https://www.wikidata.org/w/api.php"
 
 
+HEALTH = {"requests": {}, "failed": {}}   # per service: Wikipedia, Commons, Wikidata
+
+
 def api(base, **p):
     p.update(format="json", formatversion="2")
     url = base + "?" + urllib.parse.urlencode(p)
+    svc = urllib.parse.urlparse(base).hostname
+    HEALTH["requests"][svc] = HEALTH["requests"].get(svc, 0) + 1
     for attempt in range(5):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -27,6 +32,7 @@ def api(base, **p):
                 return json.load(r)
         except Exception as e:  # rate limit or network blip
             time.sleep(2 + attempt * 3)
+    HEALTH["failed"][svc] = HEALTH["failed"].get(svc, 0) + 1
     print("FAILED", url[:160], file=sys.stderr)
     return {}
 
@@ -40,6 +46,8 @@ OFFLINE = "--offline" in sys.argv          # re-run classification from data/raw
 REUSE_IMAGES = OFFLINE or os.environ.get("REUSE_IMAGES") == "1"
 RAW = ROOT / "data/raw.json"
 PREV = {r["name"]: r for r in json.loads((ROOT / "data/dinos.json").read_text())} if (ROOT / "data/dinos.json").exists() else {}
+BANNED = {l.strip() for l in (ROOT / "scripts/banned_images.txt").read_text().splitlines()
+          if l.strip() and not l.startswith("#")} if (ROOT / "scripts/banned_images.txt").exists() else set()
 
 # ---------- 1. find the right Wikipedia article ----------
 names = [n.strip() for n in (ROOT / "scripts/names.txt").read_text().splitlines() if n.strip()]
@@ -283,12 +291,14 @@ def pick_image(name, title):
     key = name.lower()[:min(7, len(name))]
     score = {}
     for f in article_images.get(title, []):
+        if f.replace("File:", "") in BANNED:
+            continue
         if key in f.lower() and not BAD.search(f):
             score[f] = score.get(f, 0) + (25 if GOOD.search(f) else 4)
     for i, w in enumerate(["restoration", "reconstruction", "life", "paleoart"]):
         for k, x in enumerate(commons_search(f"intitle:{name} {w} filetype:bitmap")):
             f, snip = x["title"], x.get("snippet", "")
-            if BAD.search(f) or re.search(r"inaccura|outdated|disputed|obsolete", snip, re.I):
+            if BAD.search(f) or f.replace("File:", "") in BANNED or re.search(r"inaccura|outdated|disputed|obsolete", snip, re.I):
                 continue
             if key not in f.lower():
                 continue
@@ -348,16 +358,38 @@ for n in names:
         and not re.search(r"\bis a (genus|species) of [^.]{0,80}dinosaur", text[:300], re.I)
     rows.append({"name": n, "wiki": t, "period": period, "ma": ma, "len": length, "group": grp,
                  "diet": diet, "tpl": tpl, "eats": eats, "notDino": not_dino})
-    if not OFFLINE and (not REUSE_IMAGES or n not in PREV):
-        cands[n] = pick_image(n, t) if t else pick_image(n, n)
+
+# Keep the pictures chosen last time, but check each one still exists on Commons with a free licence.
+GONE = set()
+if REUSE_IMAGES and not OFFLINE:
+    kept = sorted({"File:" + p["file"] for p in PREV.values() if p.get("file") and not p.get("src")})
+    now = image_info(kept)
+    for p in PREV.values():
+        f = p.get("file")
+        if not f or p.get("src"):
+            continue
+        i = now.get("File:" + f)
+        if not i or not i["url"] or not FREE.search(i["lic"] or ""):
+            GONE.add(p["name"])
+            print("picture gone or no longer free:", p["name"], f, file=sys.stderr)
+        elif i["url"].split("?")[0] != (p.get("img") or "").split("?")[0]:
+            p["img"] = i["url"].split("?")[0]   # Commons moved the file; follow it
+    HEALTH["kept_checked"], HEALTH["kept_gone"] = len(kept), len(GONE)
+NEED = {r["name"] for r in rows if not REUSE_IMAGES or r["name"] not in PREV
+        or not PREV[r["name"]].get("img") or r["name"] in GONE}
+for r in rows:
+    if not OFFLINE and r["name"] in NEED:
+        cands[r["name"]] = pick_image(r["name"], r["wiki"]) if r["wiki"] else pick_image(r["name"], r["name"])
 
 if REUSE_IMAGES:  # keep the pictures chosen last time
     for r in rows:
+        if r["name"] in NEED and not OFFLINE:
+            continue
         p = PREV.get(r["name"], {})
         for k in ("img", "file", "art", "lic", "alts"):
             if k in p:
                 r[k] = p[k]
-    rows_with_cands = [] if OFFLINE else [r for r in rows if r["name"] not in PREV]
+    rows_with_cands = [] if OFFLINE else [r for r in rows if r["name"] in NEED]
 else:
     rows_with_cands = rows
 all_files = sorted({f for fs in cands.values() for f in fs})
@@ -712,9 +744,16 @@ if CLEAR.exists():
     known = {c["file"]: c for v in cand.values() for c in v}
     need = sorted({f for f in picks.values() if f and f not in known})
     extra = image_info(["File:" + f for f in need]) if (need and not OFFLINE) else {}
+    # check the reviewed clear pictures still exist on Commons with a free licence
+    live = image_info(sorted({"File:" + f for f in picks.values() if f})) if not OFFLINE else None
+    dead = set() if live is None else {f for f in picks.values() if f and not (live.get("File:" + f) or {}).get("url")
+                                       or (f and live.get("File:" + f) and not FREE.search(live["File:" + f]["lic"] or ""))}
+    for f in sorted(dead):
+        print("clear picture gone or no longer free:", f, file=sys.stderr)
+    HEALTH["clear_checked"], HEALTH["clear_gone"] = len({f for f in picks.values() if f}), len(dead)
     for r in rows:
         f = picks.get(r["name"])
-        if not f:
+        if not f or f in dead or r.get("src"):
             continue
         c = known.get(f)
         if c:
@@ -740,6 +779,14 @@ if SUB.exists():
 out = ROOT / "data/dinos.json"
 out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps(rows, ensure_ascii=False, indent=0, separators=(",", ":")))
+new_pics = [{"name": r["name"], "file": r["file"], "img": r["img"], "art": r.get("art"), "lic": r.get("lic")}
+            for r in rows if r.get("img") and r.get("file") and not r.get("src")
+            and (PREV.get(r["name"], {}).get("file") != r["file"]) and not r.get("cimg")]
+(ROOT / "data/new_pictures.json").write_text(json.dumps(new_pics, ensure_ascii=False, indent=1))
+print(f"new or changed pictures: {len(new_pics)} (listed in data/new_pictures.json)", file=sys.stderr)
+print("HEALTH requests:", HEALTH["requests"], "failed:", HEALTH["failed"],
+      "kept pictures checked:", HEALTH.get("kept_checked", 0), "gone:", HEALTH.get("kept_gone", 0),
+      "clear pictures checked:", HEALTH.get("clear_checked", 0), "gone:", HEALTH.get("clear_gone", 0), file=sys.stderr)
 have = sum(1 for r in rows if r.get("img"))
 print(f"{len(rows)} dinosaurs, {have} with pictures, {sum(1 for r in rows if r.get('wiki'))} with articles,"
       f" {sum(1 for r in rows if r.get('group'))} grouped, {sum(1 for r in rows if r.get('period'))} with period")
