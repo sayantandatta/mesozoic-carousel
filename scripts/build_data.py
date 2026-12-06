@@ -369,7 +369,10 @@ if REUSE_IMAGES and not OFFLINE:
         if not f or p.get("src"):
             continue
         i = now.get("File:" + f)
-        if not i or not i["url"] or not FREE.search(i["lic"] or ""):
+        if f in BANNED:
+            GONE.add(p["name"])
+            print("picture banned after review:", p["name"], f, file=sys.stderr)
+        elif not i or not i["url"] or not FREE.search(i["lic"] or ""):
             GONE.add(p["name"])
             print("picture gone or no longer free:", p["name"], f, file=sys.stderr)
         elif i["url"].split("?")[0] != (p.get("img") or "").split("?")[0]:
